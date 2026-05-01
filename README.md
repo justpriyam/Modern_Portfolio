@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Priyam Gupta — Personal Portfolio Website
 
 A clean, modern portfolio website built to showcase my skills, projects and journey as a Computer Science undergraduate.  
@@ -15,3 +16,6 @@ I’m a B.Tech CSE student (Graphic Era Hill University, Bhimtal, GPA: 8.85) wit
 This portfolio is not just a static resume — it’s a reflection of my skills, passions, and journey. It aims to present real-world projects, technical abilities, and a spirit of learning and growth.  
 
 Feel free to explore the code, try out demos, or get in touch if you’d like to collaborate!
+=======
+# Modern_Portfolio
+>>>>>>> ce004b8c4b426a4b0a2d98ca9b9ce53c6786aad4
