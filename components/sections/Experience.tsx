@@ -24,7 +24,7 @@ const experiences: ExperienceItem[] = [
   {
     title: 'Competitive Programming',
     description:
-      'Solved 250+ problems on LeetCode; active on Codeforces and HackerRank.',
+      'Solved 300+ problems on LeetCode; active on Codeforces and HackerRank.',
     icon: Trophy,
     color: 'amber',
     category: 'achievement',
@@ -119,9 +119,8 @@ export default function Experience() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.08, duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
-                className={`relative flex items-start mb-8 md:mb-12 ${
-                  isLeft ? 'md:flex-row' : 'md:flex-row-reverse'
-                }`}
+                className={`relative flex items-start mb-8 md:mb-12 ${isLeft ? 'md:flex-row' : 'md:flex-row-reverse'
+                  }`}
               >
                 {/* Timeline Dot */}
                 <div className="absolute left-6 md:left-1/2 -translate-x-1/2 w-3 h-3 rounded-full border-2 border-slate-900 z-10 mt-1.5">
@@ -132,9 +131,8 @@ export default function Experience() {
                 <motion.div
                   whileHover={{ scale: 1.02, y: -2 }}
                   transition={{ type: 'spring', stiffness: 300, damping: 20 }}
-                  className={`ml-14 md:ml-0 md:w-[calc(50%-2rem)] rounded-2xl p-5 sm:p-6 glass-card hover:border-slate-700/60 ${
-                    isLeft ? 'md:mr-auto md:pr-8' : 'md:ml-auto md:pl-8'
-                  }`}
+                  className={`ml-14 md:ml-0 md:w-[calc(50%-2rem)] rounded-2xl p-5 sm:p-6 glass-card hover:border-slate-700/60 ${isLeft ? 'md:mr-auto md:pr-8' : 'md:ml-auto md:pl-8'
+                    }`}
                 >
                   {/* Category Badge */}
                   <span className={`inline-block px-2 py-0.5 rounded text-[10px] font-medium uppercase tracking-wider mb-3 ${colors.bg} ${colors.text} border ${colors.border}`}>
